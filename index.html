@@ -1,0 +1,315 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>BACCA · muebles con alma</title>
+  <meta name="description" content="BACCA muebles con alma. Sillones, mesas, textiles y objetos de diseño en Salta. Más de 30 años haciendo de cada espacio un hogar.">
+  <meta name="theme-color" content="#f4f1ec">
+  <!-- DEMO: quitar esta línea cuando la web se publique en su dominio definitivo -->
+  <meta name="robots" content="noindex, nofollow">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;600&family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Manrope:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="preload" as="image" href="img/portada-showroom.jpg" media="(min-width: 721px)">
+  <link rel="preload" as="image" href="img/portada-showroom-celular.jpg" media="(max-width: 720px)">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <div class="demo-bar">Versión demo · productos, fotos y precios de ejemplo</div>
+
+  <header class="header" id="top">
+    <div class="container header__inner">
+      <a href="#top" class="logo" aria-label="BACCA muebles con alma, inicio">
+        <img src="img/logo-bacca.svg" alt="BACCA muebles con alma" width="130" height="51">
+      </a>
+      <nav class="nav" aria-label="Principal">
+        <a href="#catalogo">Catálogo</a>
+        <a href="#personalizalo">Personalizalo</a>
+        <a href="#ambientes">Ambientes</a>
+        <a href="#nosotros">Nosotros</a>
+        <a href="#visitanos">Visitanos</a>
+      </nav>
+      <div class="header__actions">
+        <button class="icon-btn cart-btn" type="button" aria-label="Ver mi pedido" data-open-cart>
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 7h12l-1 13H7L6 7Z"/><path d="M9 7a3 3 0 0 1 6 0"/></svg>
+          <span class="cart-count" hidden>0</span>
+        </button>
+        <button class="icon-btn nav-toggle" type="button" aria-label="Abrir menú" aria-expanded="false">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 8h16M4 16h16"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- PORTADA -->
+    <section class="hero">
+      <picture class="hero__bg">
+        <source media="(max-width: 720px)" srcset="img/portada-showroom-celular.jpg">
+        <img src="img/portada-showroom.jpg" alt="Showroom de BACCA en Salta: sillón Chesterfield negro, butacas y mesa de centro de madera" fetchpriority="high">
+      </picture>
+      <div class="hero__content container">
+        <p class="eyebrow">Salta · más de 30 años de oficio</p>
+        <h1>Este mueble será<br>parte de tu <span class="script">historia</span></h1>
+        <p class="hero__lead">Sillones, mesas, textiles y objetos elegidos uno por uno para hacer de un espacio, un hogar.</p>
+        <div class="hero__cta">
+          <a href="#catalogo" class="btn btn--light">Ver catálogo</a>
+          <a href="#visitanos" class="btn btn--outline-light">Visitá el showroom</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- BENEFICIOS -->
+    <section class="perks container" aria-label="Por qué BACCA">
+      <div class="perk"><strong>Cuotas sin interés</strong><span>y todos los medios de pago</span></div>
+      <div class="perk"><strong>Personalizable</strong><span>telas, lustres y patas</span></div>
+      <div class="perk"><strong>Envíos al NOA</strong><span>a coordinar</span></div>
+      <div class="perk"><strong>Atención personal</strong><span>en el local y por WhatsApp</span></div>
+    </section>
+
+    <!-- NOVEDADES -->
+    <section class="section" id="novedades">
+      <div class="container">
+        <div class="section__head">
+          <p class="eyebrow">Recién llegados</p>
+          <h2>Novedades</h2>
+        </div>
+        <div class="rail" id="novedades-list" aria-live="polite"></div>
+      </div>
+    </section>
+
+    <!-- CATÁLOGO -->
+    <section class="section section--tint" id="catalogo">
+      <div class="container">
+        <div class="section__head">
+          <p class="eyebrow">Catálogo</p>
+          <h2>Todo para tu living, estar y comedor</h2>
+        </div>
+        <div class="chips" id="chips" role="tablist" aria-label="Categorías"></div>
+        <div class="grid" id="product-grid" aria-live="polite"></div>
+        <p class="grid__empty" id="grid-msg" hidden></p>
+      </div>
+    </section>
+
+    <!-- PERSONALIZALO -->
+    <section class="section" id="personalizalo">
+      <div class="container split">
+        <div class="split__media">
+          <img src="img/demo/sillon.svg" alt="Sillón personalizable">
+        </div>
+        <div class="split__text">
+          <p class="eyebrow">Nuestro diferencial</p>
+          <h2>Hecho a tu manera</h2>
+          <p>Cada pieza se puede adaptar a tu casa. Elegís con nosotros los detalles y la hacemos tuya.</p>
+          <ul class="custom-list">
+            <li><span>01</span><div><strong>Lustres</strong>Natural, nogal, wengue y más tonos de madera.</div></li>
+            <li><span>02</span><div><strong>Patas</strong>Madera clara, oscura o metal, según el estilo.</div></li>
+            <li><span>03</span><div><strong>Telas y texturas</strong>Linos, panas, chenilles, bouclé y cuero.</div></li>
+            <li><span>04</span><div><strong>Tejidos de los Valles Calchaquíes</strong>Almohadones con tejidos artesanales del norte.</div></li>
+          </ul>
+          <a href="#" class="btn btn--primary" data-wa="Hola! Quería personalizar un mueble.">Quiero personalizar</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- AMBIENTES -->
+    <section class="section section--dark" id="ambientes">
+      <div class="container">
+        <div class="section__head">
+          <p class="eyebrow">Inspiración</p>
+          <h2>Ambientes BACCA</h2>
+        </div>
+        <div class="gallery">
+          <figure class="gallery__item gallery__item--tall"><img src="img/demo/ambiente.svg" alt="Ambiente de ejemplo" loading="lazy"><figcaption>Living</figcaption></figure>
+          <figure class="gallery__item"><img src="img/demo/mesa.svg" alt="Ambiente de ejemplo" loading="lazy"><figcaption>Estar</figcaption></figure>
+          <figure class="gallery__item"><img src="img/demo/silla.svg" alt="Ambiente de ejemplo" loading="lazy"><figcaption>Comedor</figcaption></figure>
+          <figure class="gallery__item gallery__item--wide"><img src="img/demo/rack.svg" alt="Ambiente de ejemplo" loading="lazy"><figcaption>Detalles</figcaption></figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- NOSOTROS -->
+    <section class="section" id="nosotros">
+      <div class="container story">
+        <div class="story__intro">
+          <p class="eyebrow">Nuestra historia</p>
+          <h2>Más de 30 años de oficio, <span class="script">ahora con alma</span></h2>
+        </div>
+        <div class="story__body">
+          <p>BACCA nace de una empresa familiar con más de 30 años en el rubro del mueble: <strong>Ricardo J. Juárez SRL</strong>, especialistas en mobiliario de oficina.</p>
+          <p>En 2014, por iniciativa de Gastón G. Juárez, se suma una nueva marca, <strong>Bacca Mobiliario</strong>, con una línea de muebles para livings y comedores y toda la experiencia de la familia en el oficio.</p>
+          <p>Con el tiempo fuimos incorporando textiles, objetos de diseño, petit muebles y accesorios únicos. Y sentimos que no solo cuentan la calidad y la trayectoria, sino <strong>el alma de cada objeto</strong>: cada artículo que elegimos cuidadosamente para hacer de un espacio, un hogar.</p>
+          <p class="story__sign">Un pedacito de BACCA en tu <span class="script">hogar</span>.</p>
+        </div>
+        <div class="team">
+          <figure><div class="team__ph" aria-hidden="true"></div><figcaption>Foto del equipo</figcaption></figure>
+          <figure><div class="team__ph" aria-hidden="true"></div><figcaption>Foto del local</figcaption></figure>
+          <figure><div class="team__ph" aria-hidden="true"></div><figcaption>Foto del taller</figcaption></figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- OPINIONES -->
+    <section class="section section--tint" id="opiniones">
+      <div class="container">
+        <div class="section__head">
+          <p class="eyebrow">Lo que dicen</p>
+          <h2>Casas con alma</h2>
+        </div>
+        <div class="reviews">
+          <blockquote class="review review--ph"><p>Acá va una opinión real de un cliente de BACCA.</p><cite>Nombre del cliente</cite></blockquote>
+          <blockquote class="review review--ph"><p>Acá va una opinión real de un cliente de BACCA.</p><cite>Nombre del cliente</cite></blockquote>
+          <blockquote class="review review--ph"><p>Acá va una opinión real de un cliente de BACCA.</p><cite>Nombre del cliente</cite></blockquote>
+        </div>
+      </div>
+    </section>
+
+    <!-- PAGOS, ENVÍOS Y PREGUNTAS -->
+    <section class="section" id="ayuda">
+      <div class="container help">
+        <div>
+          <p class="eyebrow">Comprá tranquilo</p>
+          <h2>Pagos y envíos</h2>
+          <ul class="pay-list">
+            <li>Efectivo y transferencia</li>
+            <li>Tarjetas de débito y crédito</li>
+            <li>Cuotas sin interés</li>
+            <li>Mercado Pago</li>
+            <li>Envíos a Salta y al NOA, a coordinar</li>
+          </ul>
+        </div>
+        <div>
+          <p class="eyebrow">Preguntas frecuentes</p>
+          <h2>¿Tenés dudas?</h2>
+          <div class="faq">
+            <details><summary>¿Cómo compro?</summary><p>Agregá los productos a tu pedido, elegí las terminaciones y envialo por WhatsApp. Te respondemos para confirmar y coordinar el pago y la entrega.</p></details>
+            <details><summary>¿Puedo elegir telas, lustres y patas?</summary><p>Sí. La mayoría de nuestras piezas se pueden personalizar. En cada producto vas a ver las opciones disponibles, y si buscás algo distinto, consultanos.</p></details>
+            <details><summary>¿Qué formas de pago aceptan?</summary><p>Efectivo, transferencia, débito, crédito, cuotas sin interés y Mercado Pago.</p></details>
+            <details><summary>¿Cuánto demora la entrega?</summary><p class="todo">A completar por BACCA: plazos de productos en stock y a pedido.</p></details>
+            <details><summary>¿Hacen envíos?</summary><p>Sí, en Salta y a provincias del NOA. Escribinos y coordinamos el envío.</p></details>
+            <details><summary>¿Tienen garantía?</summary><p class="todo">A completar por BACCA.</p></details>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- INSTAGRAM -->
+    <section class="section section--tint" id="instagram">
+      <div class="container">
+        <div class="section__head section__head--row">
+          <div>
+            <p class="eyebrow">Seguinos</p>
+            <h2>@baccasillones</h2>
+          </div>
+          <a class="link-arrow" href="https://www.instagram.com/baccasillones/" target="_blank" rel="noopener">Ver Instagram →</a>
+        </div>
+        <div class="ig-grid">
+          <a href="https://www.instagram.com/baccasillones/" target="_blank" rel="noopener"><img src="img/demo/sillon.svg" alt="Post de Instagram" loading="lazy"></a>
+          <a href="https://www.instagram.com/baccasillones/" target="_blank" rel="noopener"><img src="img/demo/almohadon.svg" alt="Post de Instagram" loading="lazy"></a>
+          <a href="https://www.instagram.com/baccasillones/" target="_blank" rel="noopener"><img src="img/demo/espejo.svg" alt="Post de Instagram" loading="lazy"></a>
+          <a href="https://www.instagram.com/baccasillones/" target="_blank" rel="noopener"><img src="img/demo/butaca.svg" alt="Post de Instagram" loading="lazy"></a>
+        </div>
+      </div>
+    </section>
+
+    <!-- VISITANOS -->
+    <section class="section" id="visitanos">
+      <div class="container visit">
+        <div class="visit__info">
+          <p class="eyebrow">Visitanos</p>
+          <h2>Te esperamos en el showroom</h2>
+          <dl class="visit__list">
+            <dt>Dirección</dt><dd>20 de Febrero 675, Salta</dd>
+            <dt>Horarios</dt><dd>Lunes a viernes de 9 a 19 h<br>Sábados de 10 a 13 h</dd>
+            <dt>WhatsApp</dt><dd><a href="#" data-wa="Hola! Quería hacer una consulta.">387 225-1590</a></dd>
+            <dt>Email</dt><dd><a href="mailto:bacca_sillones@hotmail.com">bacca_sillones@hotmail.com</a></dd>
+          </dl>
+          <form class="contact-form" id="contact-form">
+            <label>Tu nombre<input name="nombre" required autocomplete="name"></label>
+            <label>Tu consulta<textarea name="mensaje" rows="3" required></textarea></label>
+            <button class="btn btn--primary" type="submit">Enviar por WhatsApp</button>
+          </form>
+        </div>
+        <div class="visit__map">
+          <iframe title="Mapa: 20 de Febrero 675, Salta" loading="lazy" referrerpolicy="no-referrer-when-downgrade"
+            src="https://www.google.com/maps?q=20+de+Febrero+675,+Salta,+Argentina&output=embed"></iframe>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+      <div class="logo logo--footer">
+        <img src="img/logo-bacca-claro.svg" alt="BACCA muebles con alma" width="160" height="62" loading="lazy">
+      </div>
+      <nav class="footer__links" aria-label="Redes">
+        <a href="https://www.instagram.com/baccasillones/" target="_blank" rel="noopener">Instagram</a>
+        <a href="#" data-wa="Hola!">WhatsApp</a>
+        <a href="mailto:bacca_sillones@hotmail.com">Email</a>
+      </nav>
+      <p class="footer__copy">© <span id="year"></span> BACCA · Salta, Argentina</p>
+    </div>
+  </footer>
+
+  <!-- Botón flotante de WhatsApp -->
+  <a href="#" class="wa-float" data-wa="Hola! Vi la web y quería hacer una consulta." aria-label="Escribinos por WhatsApp">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a9 9 0 0 0-7.8 13.5L3 21l4.6-1.2A9 9 0 1 0 12 3Z"/><path d="M8.5 8.5c0 3.5 3.5 7 7 7l1.2-1.6-2-1-1 .8c-1.2-.5-2.4-1.7-2.9-2.9l.8-1-1-2-1.6 1.2Z"/></svg>
+  </a>
+
+  <!-- Ficha de producto -->
+  <div class="overlay" id="overlay" hidden></div>
+  <dialog class="product-modal" id="product-modal" aria-labelledby="pm-title">
+    <button class="icon-btn modal-close" type="button" aria-label="Cerrar" data-close>
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg>
+    </button>
+    <div class="pm">
+      <div class="pm__media">
+        <img id="pm-img" alt="">
+        <div class="pm__thumbs" id="pm-thumbs"></div>
+      </div>
+      <div class="pm__info">
+        <p class="eyebrow" id="pm-cat"></p>
+        <h3 id="pm-title"></h3>
+        <p class="pm__price" id="pm-price"></p>
+        <p class="pm__stock" id="pm-stock"></p>
+        <p class="pm__desc" id="pm-desc"></p>
+        <dl class="pm__specs" id="pm-specs"></dl>
+        <form id="pm-form">
+          <div id="pm-options"></div>
+          <div class="pm__actions">
+            <label class="qty">Cantidad
+              <input type="number" id="pm-qty" min="1" max="20" value="1">
+            </label>
+            <button class="btn btn--primary" type="submit">Agregar al pedido</button>
+          </div>
+          <a href="#" class="btn btn--ghost btn--block" id="pm-wa">Consultar por WhatsApp</a>
+        </form>
+      </div>
+    </div>
+  </dialog>
+
+  <!-- Pedido -->
+  <aside class="cart" id="cart" aria-label="Mi pedido" hidden>
+    <div class="cart__head">
+      <h3>Mi pedido</h3>
+      <button class="icon-btn" type="button" aria-label="Cerrar pedido" data-close-cart>
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg>
+      </button>
+    </div>
+    <ul class="cart__items" id="cart-items"></ul>
+    <p class="cart__empty" id="cart-empty">Todavía no agregaste productos.</p>
+    <div class="cart__foot" id="cart-foot">
+      <div class="cart__total"><span>Total</span><strong id="cart-total"></strong></div>
+      <p class="cart__note">Al enviar el pedido te respondemos por WhatsApp para confirmar stock, terminaciones, pago y entrega.</p>
+      <a href="#" class="btn btn--primary btn--block" id="cart-send">Enviar pedido por WhatsApp</a>
+    </div>
+  </aside>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="js/config.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
